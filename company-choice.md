@@ -1,0 +1,4 @@
+HealthCore
+* **Empresa y por qué:** Elegí **HealthCore** por el alto impacto de optimizar la gestión clínica, reducir tiempos de espera y errores administrativos, y asumir el reto técnico de garantizar seguridad y trazabilidad en datos médicos sensibles.
+* **Departamentos de interés:** **Operaciones Clínicas** (agendas, seguimiento y reducción de *no-shows*) y **Administración/Cumplimiento** (validación de datos, facturación y normativas HIPAA/GDPR).
+* **Reto principal:** Construir el **sistema automatizado de gestión de citas y triaje con IA**, integrando webhooks, recordatorios inteligentes y clasificación segura de solicitudes con trazabilidad completa.
